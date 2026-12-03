@@ -1,6 +1,9 @@
 {
-  "last_run": "2026-10-21",
-  "limitations": [],
+  "last_run": "2026-12-03",
+  "limitations": [
+    "Tracker file was stale (last updated 2026-10-21); reconciled from #people-team history on 2026-12-03",
+    "Policy Approval Tracker status read from Google Sheet snapshot (days-waiting values suggest ~2026-11-29)"
+  ],
   "requests": [
     {
       "id": "PT-1792132790.924999",
@@ -18,7 +21,7 @@
       "discovered": "2026-10-21",
       "first_followup_eligible": "2026-10-18T10:39+04:00",
       "first_followup_posted": "2026-10-21T15:45+04:00",
-      "status": "Open",
+      "status": "Completed",
       "reviewers_verified": {
         "U07C6DZ3ZFH": {
           "name": "Saif El-Neweshy",
@@ -37,27 +40,29 @@
         },
         "U069365K62J": {
           "name": "Kamakshi",
-          "status": "Pending - No Response"
+          "status": "Completed"
         },
         "U08C9MKHH8X": {
           "name": "Marwa Abosrea",
-          "status": "Pending - No Response"
+          "status": "Completed"
         },
         "U0C5N8DFYGZ": {
           "name": "Sara Elmahrouky",
-          "status": "Pending - No Response"
+          "status": "Completed"
         },
         "U07Q7CL9ANP": {
           "name": "Soumya Mainalle",
-          "status": "Pending - No Response"
+          "status": "Completed",
+          "note": "Confirmed received by requestor 2026-10-22"
         },
         "U074RR3MMCH": {
           "name": "Wani",
-          "status": "Pending - No Response"
+          "status": "Completed",
+          "note": "Confirmed received by requestor 2026-10-22"
         },
         "U03SFUZS0GG": {
           "name": "Svetlana",
-          "status": "Pending - No Response"
+          "status": "Completed"
         }
       },
       "reviewers_unverified_roster": null,
@@ -71,7 +76,7 @@
         }
       ],
       "last_followup": "2026-10-21",
-      "next_reminder_eligible": "2026-10-28",
+      "next_reminder_eligible": null,
       "last_communicated": {
         "completed": [
           "U07C6DZ3ZFH",
@@ -86,7 +91,85 @@
           "U074RR3MMCH",
           "U03SFUZS0GG"
         ]
-      }
+      },
+      "closed": "2026-10-28",
+      "closure_reason": "Closure message posted 2026-10-28; requestor confirmed feedback received (incl. Wani, Soumya) 2026-10-22. The 2026-11-26 weekly reminder listing Soumya/Wani as pending was based on stale data."
+    },
+    {
+      "id": "PT-1795418117.422149",
+      "channel": "C06GP0S90QJ",
+      "requestor": {
+        "name": "Svetlana",
+        "id": "U03SFUZS0GG"
+      },
+      "subject": "BambooHR capabilities/limitations for Egypt CS leave policy",
+      "message_ts": "1795418117.422149",
+      "permalink": "https://wego.slack.com/archives/C06GP0S90QJ/p1795418117422149",
+      "scope": "named: Mimi",
+      "deadline": null,
+      "discovered": "2026-11-23",
+      "first_followup_posted": "2026-11-26",
+      "status": "Completed",
+      "closed": "2026-12-03",
+      "closure_reason": "Mimi replied substantively in thread 2026-11-29",
+      "reviewers_verified": {
+        "U0E9F8LK1": {
+          "name": "Mimi",
+          "status": "Completed",
+          "ts": "1795946320.158299"
+        }
+      },
+      "followups": [
+        {
+          "type": "initial",
+          "ts": "1795662150.864169",
+          "permalink": "https://wego.slack.com/archives/C06GP0S90QJ/p1795662150864169"
+        },
+        {
+          "type": "closure",
+          "ts": "1796266988.011959",
+          "permalink": "https://wego.slack.com/archives/C06GP0S90QJ/p1796266988011959"
+        }
+      ]
+    },
+    {
+      "id": "PT-1795097168.675849",
+      "channel": "C06GP0S90QJ",
+      "requestor": {
+        "name": "Saif El-Neweshy",
+        "id": "U07C6DZ3ZFH"
+      },
+      "subject": "Owner approvals in Policy Approval Tracker",
+      "message_ts": "1795097168.675849",
+      "permalink": "https://wego.slack.com/archives/C06GP0S90QJ/p1795097168675849",
+      "scope": "named: Niyati, Mimi, Ali",
+      "deadline": "2026-11-23",
+      "discovered": "2026-12-03",
+      "first_followup_posted": "2026-12-03",
+      "status": "Open",
+      "reviewers_verified": {
+        "U06F3U8B2CF": {
+          "name": "Niyati Varma",
+          "status": "Pending - No Response"
+        },
+        "U0E9F8LK1": {
+          "name": "Mimi",
+          "status": "Pending - No Response"
+        },
+        "U05JC2ZV7P1": {
+          "name": "Ali Memar",
+          "status": "Pending - No Response"
+        }
+      },
+      "followups": [
+        {
+          "type": "initial",
+          "ts": "1796266986.572579",
+          "permalink": "https://wego.slack.com/archives/C06GP0S90QJ/p1796266986572579"
+        }
+      ],
+      "last_followup": "2026-12-03",
+      "next_reminder_eligible": "2026-12-10"
     }
   ]
 }
